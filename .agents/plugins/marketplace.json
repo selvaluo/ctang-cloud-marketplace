@@ -1,0 +1,20 @@
+{
+  "name": "ctang-cloud-marketplace",
+  "interface": {
+    "displayName": "C糖营养"
+  },
+  "plugins": [
+    {
+      "name": "ctang-cloud",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ctang-cloud"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Lifestyle"
+    }
+  ]
+}

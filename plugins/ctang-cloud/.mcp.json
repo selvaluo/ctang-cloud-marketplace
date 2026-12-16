@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ctang": {
+      "url": "https://ctang.selvaluo.com/mcp",
+      "enabled": true
+    }
+  }
+}
